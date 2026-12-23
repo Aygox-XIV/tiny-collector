@@ -3601,7 +3601,8 @@
       "source": [
         { "type": "Journey", "kind": "item", "fragment": true, "name": "Patrol: Seaside" },
         { "type": "Journey", "kind": "item", "fragment": true, "name": "Request: Garden Duty" },
-        { "type": "Journey", "kind": "item", "fragment": true, "name": "Lost Alchemist Cache" }
+        { "type": "Journey", "kind": "item", "fragment": true, "name": "Lost Alchemist Cache" },
+        { "type": "Journey", "kind": "item", "fragment": true, "name": "Exploration: Sunken Library" }
       ],
       "image": { "fandom_wiki_image_path": "a/aa/Timeless_Schematics.png" }
     },
