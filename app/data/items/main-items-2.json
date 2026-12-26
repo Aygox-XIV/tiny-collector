@@ -2240,7 +2240,8 @@
       "name": "Decor: Cyclop Onions",
       "id": 1367,
       "category": "Decor",
-      "source": [{ "type": "Harvest", "kind": "item", "fragment": true, "name": "Onion" }]
+      "source": [{ "type": "Harvest", "kind": "item", "fragment": true, "name": "Onion" }],
+      "image": { "fandom_wiki_image_path": "5/51/Onion.png" }
     },
     {
       "name": "Mato",
@@ -2262,7 +2263,8 @@
       "name": "Decor: Ruby Matoes",
       "id": 1368,
       "category": "Decor",
-      "source": [{ "type": "Harvest", "kind": "item", "fragment": true, "name": "Mato" }]
+      "source": [{ "type": "Harvest", "kind": "item", "fragment": true, "name": "Mato" }],
+      "image": { "fandom_wiki_image_path": "6/61/Mato.png" }
     },
     {
       "name": "Salad",
@@ -2285,7 +2287,8 @@
       "name": "Decor: Salad",
       "id": 1381,
       "category": "Decor",
-      "source": [{ "type": "Harvest", "kind": "item", "fragment": true, "name": "Salad" }]
+      "source": [{ "type": "Harvest", "kind": "item", "fragment": true, "name": "Salad" }],
+      "image": { "fandom_wiki_image_path": "e/e7/Salad_%28Decor%29.png" }
     },
     {
       "name": "Brown Heads",
@@ -2301,7 +2304,8 @@
       "name": "Decor: Brown Heads",
       "id": 1366,
       "category": "Decor",
-      "source": [{ "type": "Harvest", "kind": "item", "fragment": true, "name": "Brown Heads" }]
+      "source": [{ "type": "Harvest", "kind": "item", "fragment": true, "name": "Brown Heads" }],
+      "image": { "fandom_wiki_image_path": "b/b5/Brown_Heads_%28Decor%29.png" }
     },
     {
       "name": "Pomecurrants",
@@ -2367,9 +2371,18 @@
       "source": [{ "type": "City", "kind": "recipe", "fragment": false, "subtype": "Research", "name": "Gizmoshop" }]
     },
     {
-      "name": "GEAR_PIEZORITE_LENS",
+      "name": "Piezorite Lens",
       "id": 1391,
       "category": "Material",
+      "recipe": {
+        "ingredient": [
+          { "name": "Piezorite", "quantity": 1, "id": 1365 },
+          { "name": "Ancient Alloy", "quantity": 1, "id": 1396 },
+          { "name": "Databoard", "quantity": 1, "id": 529 }
+        ],
+        "craft_amount": 1
+      },
+      "license_amount": 750,
       "source": [{ "type": "City", "kind": "recipe", "fragment": false, "subtype": "Research", "name": "Gizmoshop" }]
     },
     {
@@ -2380,8 +2393,8 @@
         "ingredient": [
           { "name": "Ancient Alloy", "quantity": 1, "id": 1396 },
           { "name": "Iron", "quantity": 1, "id": 157 },
-          { "name": "GEAR_PIEZORITE_FOCAL", "quantity": 1, "id": 1393 },
-          { "name": "GEAR_PIEZORITE_LENS", "quantity": 1, "id": 1391 }
+          { "name": "Piezorite Focal", "quantity": 1, "id": 1393 },
+          { "name": "Piezorite Lens", "quantity": 1, "id": 1391 }
         ],
         "craft_amount": 1
       },
@@ -2389,7 +2402,7 @@
       "source": [{ "type": "City", "kind": "recipe", "fragment": false, "subtype": "Research", "name": "Gizmoshop" }]
     },
     {
-      "name": "GEAR_PIEZORITE_FOCAL",
+      "name": "Piezorite Focal",
       "id": 1393,
       "category": "Material",
       "recipe": {
@@ -2411,7 +2424,7 @@
         "ingredient": [
           { "name": "Ancient Alloy", "quantity": 1, "id": 1396 },
           { "name": "Iron", "quantity": 1, "id": 157 },
-          { "name": "GEAR_PIEZORITE_LENS", "quantity": 1, "id": 1391 },
+          { "name": "Piezorite Lens", "quantity": 1, "id": 1391 },
           { "name": "Aether Charge", "quantity": 1, "id": 104 }
         ],
         "craft_amount": 1
@@ -2427,7 +2440,7 @@
         "ingredient": [
           { "name": "Ancient Alloy", "quantity": 1, "id": 1396 },
           { "name": "Iron", "quantity": 1, "id": 157 },
-          { "name": "GEAR_PIEZORITE_LENS", "quantity": 1, "id": 1391 },
+          { "name": "Piezorite Lens", "quantity": 1, "id": 1391 },
           { "name": "Aether Charge", "quantity": 1, "id": 104 }
         ],
         "craft_amount": 1
@@ -2459,8 +2472,8 @@
         "ingredient": [
           { "name": "Ancient Alloy", "quantity": 2, "id": 1396 },
           { "name": "Iron", "quantity": 2, "id": 157 },
-          { "name": "GEAR_PIEZORITE_FOCAL", "quantity": 1, "id": 1393 },
-          { "name": "GEAR_PIEZORITE_LENS", "quantity": 1, "id": 1391 }
+          { "name": "Piezorite Focal", "quantity": 1, "id": 1393 },
+          { "name": "Piezorite Lens", "quantity": 1, "id": 1391 }
         ],
         "craft_amount": 1
       },
@@ -2475,13 +2488,14 @@
         "ingredient": [
           { "name": "Ancient Alloy", "quantity": 2, "id": 1396 },
           { "name": "Iron", "quantity": 2, "id": 157 },
-          { "name": "GEAR_PIEZORITE_LENS", "quantity": 1, "id": 1391 },
+          { "name": "Piezorite Lens", "quantity": 1, "id": 1391 },
           { "name": "Sun Linen", "quantity": 1, "id": 415 }
         ],
         "craft_amount": 1
       },
       "license_amount": 750,
-      "source": [{ "type": "City", "kind": "recipe", "fragment": false, "subtype": "Research", "name": "Ardent Forge" }]
+      "source": [{ "type": "City", "kind": "recipe", "fragment": false, "subtype": "Research", "name": "Ardent Forge" }],
+      "image": { "fandom_wiki_image_path": "5/5b/Spellbreaker%27s_Rapier.png" }
     },
     {
       "name": "Spellbreaker's Staff",
@@ -2491,8 +2505,8 @@
         "ingredient": [
           { "name": "Ancient Alloy", "quantity": 2, "id": 1396 },
           { "name": "Iron", "quantity": 2, "id": 157 },
-          { "name": "GEAR_PIEZORITE_FOCAL", "quantity": 1, "id": 1393 },
-          { "name": "GEAR_PIEZORITE_LENS", "quantity": 1, "id": 1391 }
+          { "name": "Piezorite Focal", "quantity": 1, "id": 1393 },
+          { "name": "Piezorite Lens", "quantity": 1, "id": 1391 }
         ],
         "craft_amount": 1
       },
@@ -2551,8 +2565,8 @@
         "ingredient": [
           { "name": "Ancient Alloy", "quantity": 2, "id": 1396 },
           { "name": "Iron", "quantity": 2, "id": 157 },
-          { "name": "GEAR_PIEZORITE_FOCAL", "quantity": 1, "id": 1393 },
-          { "name": "GEAR_PIEZORITE_LENS", "quantity": 1, "id": 1391 }
+          { "name": "Piezorite Focal", "quantity": 1, "id": 1393 },
+          { "name": "Piezorite Lens", "quantity": 1, "id": 1391 }
         ],
         "craft_amount": 1
       },
@@ -2567,7 +2581,7 @@
         "ingredient": [
           { "name": "Ancient Alloy", "quantity": 2, "id": 1396 },
           { "name": "Iron", "quantity": 1, "id": 157 },
-          { "name": "GEAR_PIEZORITE_LENS", "quantity": 1, "id": 1391 },
+          { "name": "Piezorite Lens", "quantity": 1, "id": 1391 },
           { "name": "Leather", "quantity": 4, "id": 369 }
         ],
         "craft_amount": 1
