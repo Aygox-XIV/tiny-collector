@@ -2692,6 +2692,405 @@
       "image": { "fandom_wiki_image_path": "c/cc/Smoked_Moonfish.png" }
     },
     {
+      "name": "Violet Woolsworn Hat",
+      "id": 1421,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Violet Paint", "quantity": 1, "id": 350 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": false, "name": "Strange Seed" }]
+    },
+    {
+      "name": "Violet Woolsworn Scarf",
+      "id": 1422,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Violet Paint", "quantity": 1, "id": 350 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": false, "name": "Strange Seed" }]
+    },
+    {
+      "name": "Violet Woolsworn Coat",
+      "id": 1423,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Violet Paint", "quantity": 1, "id": 350 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": false, "name": "Strange Seed" }]
+    },
+    {
+      "name": "Violet Woolsworn Boots",
+      "id": 1424,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Violet Paint", "quantity": 1, "id": 350 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": false, "name": "Strange Seed" }]
+    },
+    {
+      "name": "Orange Woolsworn Hat",
+      "id": 1425,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Orange Paint", "quantity": 1, "id": 289 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": false, "name": "Strange Seed" }]
+    },
+    {
+      "name": "Orange Woolsworn Scarf",
+      "id": 1426,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Orange Paint", "quantity": 1, "id": 289 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": false, "name": "Strange Seed" }]
+    },
+    {
+      "name": "Orange Woolsworn Coat",
+      "id": 1427,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Orange Paint", "quantity": 1, "id": 289 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": false, "name": "Strange Seed" }]
+    },
+    {
+      "name": "Orange Woolsworn Boots",
+      "id": 1428,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Orange Paint", "quantity": 1, "id": 289 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": false, "name": "Strange Seed" }]
+    },
+    {
+      "name": "Black Woolsworn Hat",
+      "id": 1429,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Black Paint", "quantity": 1, "id": 409 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": true, "name": "Even Stranger Seed" }]
+    },
+    {
+      "name": "Black Woolsworn Scarf",
+      "id": 1430,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Black Paint", "quantity": 1, "id": 409 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": true, "name": "Even Stranger Seed" }]
+    },
+    {
+      "name": "Black Woolsworn Coat",
+      "id": 1431,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Black Paint", "quantity": 1, "id": 409 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": true, "name": "Even Stranger Seed" }]
+    },
+    {
+      "name": "Black Woolsworn Boots",
+      "id": 1432,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Black Paint", "quantity": 1, "id": 409 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Harvest", "kind": "recipe", "fragment": true, "name": "Even Stranger Seed" }]
+    },
+    {
+      "name": "Yellow Woolsworn Hat",
+      "id": 1433,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Yellow Paint", "quantity": 1, "id": 358 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Task Chest", "kind": "recipe", "fragment": false, "subtype": "Evercold Isle (part 2)", "name": "Final Chest" }]
+    },
+    {
+      "name": "Yellow Woolsworn Scarf",
+      "id": 1434,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Yellow Paint", "quantity": 1, "id": 358 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Task Chest", "kind": "recipe", "fragment": false, "subtype": "Evercold Isle (part 2)", "name": "Final Chest" }]
+    },
+    {
+      "name": "Yellow Woolsworn Coat",
+      "id": 1435,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Yellow Paint", "quantity": 1, "id": 358 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Task Chest", "kind": "recipe", "fragment": false, "subtype": "Evercold Isle (part 2)", "name": "Final Chest" }]
+    },
+    {
+      "name": "Yellow Woolsworn Boots",
+      "id": 1436,
+      "category": "Gear",
+      "license_amount": 70,
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 1, "id": 372 },
+          { "name": "Yellow Paint", "quantity": 1, "id": 358 }
+        ],
+        "craft_amount": 1
+      },
+      "source": [{ "type": "Task Chest", "kind": "recipe", "fragment": false, "subtype": "Evercold Isle (part 2)", "name": "Final Chest" }]
+    },
+    {
+      "name": "Dark Chocolate Roll",
+      "id": 1437,
+      "category": "Consumables",
+      "recipe": {
+        "ingredient": [
+          { "name": "Wheat Flour", "quantity": 4, "id": 125 },
+          { "name": "Evercold Milk", "quantity": 4, "id": 206 },
+          { "name": "Drakegull Egg", "quantity": 4, "id": 144 },
+          { "name": "Dark Chocolate", "quantity": 4, "id": 182 }
+        ],
+        "craft_amount": 4
+      },
+      "license_amount": 500,
+      "source": [
+        { "type": "Journey", "kind": "recipe", "fragment": true, "subtype": "Evercold Isle (part 1)", "name": "Exploration: Dwarf Cocoa Forest" },
+        { "type": "Journey", "kind": "recipe", "fragment": true, "subtype": "Evercold Isle (part 2)", "name": "Exploration: Dwarf Cocoa Forest" }
+      ]
+    },
+    {
+      "name": "Evercold Roll",
+      "id": 1438,
+      "category": "Consumables",
+      "recipe": {
+        "ingredient": [
+          { "name": "Wheat Flour", "quantity": 4, "id": 125 },
+          { "name": "Evercold Milk", "quantity": 4, "id": 206 },
+          { "name": "Drakegull Egg", "quantity": 4, "id": 144 },
+          { "name": "Evercold Chocolate", "quantity": 4, "id": 204 }
+        ],
+        "craft_amount": 4
+      },
+      "license_amount": 500,
+      "source": [
+        { "type": "Journey", "kind": "recipe", "fragment": true, "subtype": "Evercold Isle (part 1)", "name": "Exploration: Crystals Formations" },
+        { "type": "Journey", "kind": "recipe", "fragment": true, "subtype": "Evercold Isle (part 2)", "name": "Explo: Ancient Crystals Formations" }
+      ]
+    },
+    {
+      "name": "Gingerbread Roll",
+      "id": 1439,
+      "category": "Consumables",
+      "recipe": {
+        "ingredient": [
+          { "name": "Wheat Flour", "quantity": 4, "id": 125 },
+          { "name": "Evercold Milk", "quantity": 4, "id": 206 },
+          { "name": "Drakegull Egg", "quantity": 4, "id": 144 },
+          { "name": "Enchanted Gingerbread Dough", "quantity": 4, "id": 196 }
+        ],
+        "craft_amount": 4
+      },
+      "license_amount": 500,
+      "source": [
+        { "type": "Journey", "kind": "recipe", "fragment": true, "subtype": "Evercold Isle (part 1)", "name": "Exploration: Gingerbread Falls" },
+        { "type": "Journey", "kind": "recipe", "fragment": true, "subtype": "Evercold Isle (part 2)", "name": "Exploration: Gingerbread Falls" }
+      ]
+    },
+    {
+      "name": "White Chocolate Roll",
+      "id": 1440,
+      "category": "Consumables",
+      "recipe": {
+        "ingredient": [
+          { "name": "Wheat Flour", "quantity": 4, "id": 125 },
+          { "name": "Evercold Milk", "quantity": 4, "id": 206 },
+          { "name": "Drakegull Egg", "quantity": 4, "id": 144 },
+          { "name": "White Chocolate", "quantity": 4, "id": 356 }
+        ],
+        "craft_amount": 4
+      },
+      "license_amount": 500,
+      "source": [
+        { "type": "Journey", "kind": "recipe", "fragment": true, "subtype": "Evercold Isle (part 1)", "name": "Exploration: Chilling Around" },
+        { "type": "Journey", "kind": "recipe", "fragment": true, "subtype": "Evercold Isle (part 2)", "name": "Exploration: Chilling Around" }
+      ]
+    },
+    {
+      "name": "Dark Cocoa Drink",
+      "id": 1441,
+      "category": "Consumables",
+      "recipe": {
+        "ingredient": [
+          { "name": "Fresh Milk", "quantity": 4, "id": 121 },
+          { "name": "Dark Chocolate", "quantity": 4, "id": 182 },
+          { "name": "Sunsugar", "quantity": 2, "id": 122 }
+        ],
+        "craft_amount": 4
+      },
+      "license_amount": 550,
+      "source": [{ "type": "Task Chest", "kind": "recipe", "fragment": false, "subtype": "Evercold Isle (part 2)", "name": "Second Chest (6 tasks)" }]
+    },
+    {
+      "name": "Chocolate Cream Puff",
+      "id": 1442,
+      "category": "Consumables",
+      "recipe": {
+        "ingredient": [
+          { "name": "Wheat Flour", "quantity": 4, "id": 125 },
+          { "name": "Fresh Milk", "quantity": 2, "id": 121 },
+          { "name": "Chocolate", "quantity": 4, "id": 161 },
+          { "name": "Drakegull Egg", "quantity": 4, "id": 144 }
+        ],
+        "craft_amount": 4
+      },
+      "license_amount": 250,
+      "source": [{ "type": "Task Chest", "kind": "recipe", "fragment": false, "subtype": "Evercold Isle (part 2)", "name": "First Chest (3 tasks)" }]
+    },
+    {
+      "name": "Chocolate Box",
+      "id": 1443,
+      "category": "Consumables",
+      "recipe": {
+        "ingredient": [
+          { "name": "Milk Chocolate", "quantity": 5, "id": 274 },
+          { "name": "White Chocolate", "quantity": 5, "id": 356 },
+          { "name": "Dark Chocolate", "quantity": 5, "id": 182 }
+        ],
+        "craft_amount": 2
+      },
+      "license_amount": 550,
+      "source": [{ "type": "Task", "kind": "recipe", "fragment": false, "subtype": "Evercold Isle (part 2)", "name": "Harvest 100 Cocoa" }]
+    },
+    {
+      "name": "Fancy Chocolate Box",
+      "id": 1444,
+      "category": "Consumables",
+      "recipe": {
+        "ingredient": [
+          { "name": "Evercold Chocolate", "quantity": 4, "id": 204 },
+          { "name": "Health Chocolate", "quantity": 4, "id": 230 },
+          { "name": "Mana Chocolate", "quantity": 4, "id": 270 }
+        ],
+        "craft_amount": 2
+      },
+      "license_amount": 550,
+      "source": [
+        {
+          "type": "Task",
+          "kind": "recipe",
+          "fragment": false,
+          "subtype": "Evercold Isle (part 2)",
+          "name": "Sell 300 items of the Gingerbread category"
+        }
+      ]
+    },
+    {
+      "name": "Evercold Cocoa Drink",
+      "id": 1445,
+      "category": "Consumables",
+      "recipe": {
+        "ingredient": [
+          { "name": "Fresh Milk", "quantity": 4, "id": 121 },
+          { "name": "Dark Chocolate", "quantity": 4, "id": 182 },
+          { "name": "Evercold Crystals", "quantity": 2, "id": 202 },
+          { "name": "Sunsugar", "quantity": 2, "id": 122 }
+        ],
+        "craft_amount": 4
+      },
+      "license_amount": 550,
+      "source": [{ "type": "Task Chest", "kind": "recipe", "fragment": false, "subtype": "Evercold Isle (part 2)", "name": "Third Chest (9 tasks)" }]
+    },
+    {
+      "name": "Jelliette Plush",
+      "id": 1446,
+      "category": "Gear",
+      "recipe": {
+        "ingredient": [
+          { "name": "Enchanted Yarn", "quantity": 2, "id": 372 },
+          { "name": "Violet Paint", "quantity": 1, "id": 350 }
+        ],
+        "craft_amount": 1
+      },
+      "license_amount": 800,
+      "source": [{ "type": "Task Chest", "kind": "recipe", "fragment": false, "subtype": "Evercold Isle (part 2)", "name": "Final Chest" }]
+    },
+    {
       "name": "Dwarf Cocoa Seed",
       "id": 1199,
       "category": "Plant",
